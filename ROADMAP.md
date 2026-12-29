@@ -216,7 +216,7 @@ An independent expected-fact regression exposed local recovery dropping whole ex
 
 ## Approved CV-tailoring roadmap — 2026-10-12
 
-Owner approval resumes CV tailoring after the supplied process/audit. First delivery: durable owned generated snapshots and revision-checked wording decisions, latest-session recovery and explicit draft saves. Next: stable CV sections, visibility/strategy, section-aware review, versioned standard export, supported Falck DOCX layout/conversion, independent actual-file review and application integration. Existing functions remain. No full-journey or live-model quality claim is made by this first delivery.
+Owner approval resumes CV tailoring after the supplied process/audit. First delivery: durable owned generated snapshots and revision-checked wording decisions, latest-session recovery and explicit draft saves. Next: stable CV sections, visibility/strategy, section-aware review, versioned standard export, supported candidate-template DOCX layout/conversion, independent actual-file review and application integration. Existing functions remain. No full-journey or live-model quality claim is made by this first delivery.
 
 
 ## CV section-review checkpoint — 2026-10-12
@@ -272,7 +272,7 @@ Delivered locally: one chosen presentation using the previous suggestion-card de
 
 ## 2026-10-12 — Reviewed CV file drafts
 
-Delivered for review: standard DOCX/PDF draft generation from immutable reviewed wording, independent actual-file character readback, revision/source-guarded artifact persistence and draft downloads (ADR 0043). Next: independent semantic, structural and visual review of both actual files and explicit readiness approval. Supported Falck/template fidelity remains later work. Character preservation alone is not CV_READY.
+Delivered for review: standard DOCX/PDF draft generation from immutable reviewed wording, independent actual-file character readback, revision/source-guarded artifact persistence and draft downloads (ADR 0043). Next: independent semantic, structural and visual review of both actual files and explicit readiness approval. Supported candidate-template fidelity remains later work. Character preservation alone is not CV_READY.
 
 
 ## 2026-10-13 — Joined journey quality and CV coverage
