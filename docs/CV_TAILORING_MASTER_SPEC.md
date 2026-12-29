@@ -955,7 +955,7 @@ Tilby kontrollert reanalyse ved vesentlige endringer.
 
 Bruk kandidatens godkjente CV-mal.
 
-For pilotbrukeren benyttes Falck-malen som standard.
+For pilotbrukeren benyttes en egen valgt CV-mal som standard.
 
 Dette er brukerpreferanse, ikke en universell mal for alle Career Agent-brukere.
 
